@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Logitech USB Vendor ID 0x046D (1133 decimal).
+         Product ID is intentionally omitted so all G102/G203 LIGHTSYNC revisions
+         are detected and verified at runtime via HID++ 2.0 feature discovery. -->
+    <usb-device vendor-id="1133" />
+</resources>

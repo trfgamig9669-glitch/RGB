@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">G102 RGB</string>
+    <string name="app_subtitle">LIGHTSYNC 2ND GEN • USB HID++ 2.0</string>
+    <string name="status_connected">CONNECTED</string>
+    <string name="status_disconnected">DISCONNECTED</string>
+    <string name="status_permission_needed">USB PERMISSION NEEDED</string>
+    <string name="status_connecting">HANDSHAKING HID++</string>
+    <string name="rgb_on">RGB ON</string>
+    <string name="rgb_off">RGB OFF</string>
+    <string name="rgb_busy">SENDING…</string>
+    <string name="action_scan_usb">Scan USB OTG</string>
+    <string name="action_grant_permission">Grant USB Access</string>
+    <string name="mouse_visual_description">Logitech G102 LIGHTSYNC gaming mouse lighting preview</string>
+</resources>

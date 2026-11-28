@@ -1,0 +1,6 @@
+{
+  "name": "G102 RGB Controller",
+  "description": "Native Android USB-C OTG HID++ 2.0 RGB lighting controller for Logitech G102 LIGHTSYNC gaming mouse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
